@@ -47,4 +47,4 @@ def test_near_miss_is_not_fuzzy_matched():
     # search_fuzzy() would happily return a country here. That is the failure
     # mode this module exists to prevent.
     with pytest.raises(UnknownCountry):
-        to_iso3("Northern Ireland Republic of Nowhere")
+        to_iso3("West Virginia")

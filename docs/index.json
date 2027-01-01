@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T14:35:08Z",
+  "generated_at": "2027-01-01T14:59:49Z",
   "source": {
     "page": "List of members of the United Nations Security Council",
-    "revid": 1393958789
+    "revid": 1394368495
   },
-  "year": 2026,
+  "year": 2027,
   "members": [
     {
       "name": "China",
@@ -48,6 +48,14 @@
       "term_end": null
     },
     {
+      "name": "Austria",
+      "iso3": "AUT",
+      "permanent": false,
+      "regional_group": "western_european_others",
+      "term_start": 2027,
+      "term_end": 2028
+    },
+    {
       "name": "Bahrain",
       "iso3": "BHR",
       "permanent": false,
@@ -72,20 +80,12 @@
       "term_end": 2027
     },
     {
-      "name": "Denmark",
-      "iso3": "DNK",
+      "name": "Kyrgyzstan",
+      "iso3": "KGZ",
       "permanent": false,
-      "regional_group": "western_european_others",
-      "term_start": 2025,
-      "term_end": 2026
-    },
-    {
-      "name": "Greece",
-      "iso3": "GRC",
-      "permanent": false,
-      "regional_group": "western_european_others",
-      "term_start": 2025,
-      "term_end": 2026
+      "regional_group": "asia_pacific",
+      "term_start": 2027,
+      "term_end": 2028
     },
     {
       "name": "Latvia",
@@ -104,28 +104,28 @@
       "term_end": 2027
     },
     {
-      "name": "Pakistan",
-      "iso3": "PAK",
+      "name": "Portugal",
+      "iso3": "PRT",
       "permanent": false,
-      "regional_group": "asia_pacific",
-      "term_start": 2025,
-      "term_end": 2026
+      "regional_group": "western_european_others",
+      "term_start": 2027,
+      "term_end": 2028
     },
     {
-      "name": "Panama",
-      "iso3": "PAN",
+      "name": "Trinidad and Tobago",
+      "iso3": "TTO",
       "permanent": false,
       "regional_group": "latin_american_caribbean",
-      "term_start": 2025,
-      "term_end": 2026
+      "term_start": 2027,
+      "term_end": 2028
     },
     {
-      "name": "Somalia",
-      "iso3": "SOM",
+      "name": "Zimbabwe",
+      "iso3": "ZWE",
       "permanent": false,
       "regional_group": "african",
-      "term_start": 2025,
-      "term_end": 2026
+      "term_start": 2027,
+      "term_end": 2028
     }
   ]
 }
